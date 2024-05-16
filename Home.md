@@ -1,1 +1,26 @@
-Welcome to the 2024-MC2-M1-PrincessMaker wiki!
+<div align="center">
+[Logo/Cover Image]
+
+_**💃✨ Team Princess Maker's History ✨🧚**_
+
+</div>
+
+
+## 👌 Rules
+- 브랜치 전략
+- 커밋 컨벤션
+- 코딩 컨벤션
+- 폴더링
+
+## 📚 데일리 스크럼 & 회고
+> 회고는 매일 밤 자기전에 작성, 데일리 스크럼은 세션 시작시간에 진행합니다.
+
+|Date|Link|Date|Link|
+|:----:|:----:|:----:|:----:|
+|240513|❌    |240520|-    |
+|240514|❌    |240521|-    |
+|240515|❌    |240522|-    |
+|240516|[✨](https://github.com/DeveloperAcademy-POSTECH/2024-MC2-M1-PrincessMaker/issues/2)     |240523|-     |
+|240517|-     |240524|-     |
+|240518|-     |240525|-     |
+|240519|-     |240526|-     |
