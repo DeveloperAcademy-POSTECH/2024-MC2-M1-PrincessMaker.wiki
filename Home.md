@@ -4,7 +4,7 @@
 _**💃✨ Team Princess Maker's History ✨🧚**_
 
 </div>
-
+<br>
 
 ## 👌 Rules
 - 코딩 컨벤션
@@ -12,6 +12,8 @@ _**💃✨ Team Princess Maker's History ✨🧚**_
 - [🔀 깃 컨벤션](https://github.com/DeveloperAcademy-POSTECH/2024-MC2-M1-PrincessMaker/wiki/🔀-깃-컨벤션)
 - 코드리뷰
 - 폴더링
+
+<br>
 
 ## 📚 데일리 스크럼 & 회고
 > 회고는 매일 밤 자기전에 작성, 데일리 스크럼은 세션 시작시간에 진행합니다.
