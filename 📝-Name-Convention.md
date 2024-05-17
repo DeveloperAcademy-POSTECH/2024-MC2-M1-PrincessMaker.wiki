@@ -11,8 +11,7 @@
   [Setting]: 세팅
   ```
 
-### 1. Issue Naming
-- **이슈 Title**
+### 1. Issue Title
 
   ```
   [Prefix] 이슈 타이틀
@@ -27,15 +26,20 @@
  ```
 
 ### 3. Commit Naming
-- **Commit Summary**
   
   ```
   [prefix] #이슈번호 - 이슈 내용
   - 상세내용
+
+  
   
   Ex)
   // 1번 이슈에서 새로운 기능(Feat)을 구현한 경우
   [Feat] #1 - 기능 구현
   // 1번 이슈에서 레이아웃(Design)을 구현한 경우
   [Design] #1 - 레이아웃 구현
+
+  In CLI) 
+  git commit -m "[Design] #24 - Cloth List UI 구현" -m "상세설명입니다. 리스트 생김새만 구현했고, 아직 당겨서 새로 추가는 불가능해요"
+
   ```
