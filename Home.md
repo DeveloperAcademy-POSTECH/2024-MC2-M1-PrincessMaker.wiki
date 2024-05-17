@@ -8,7 +8,7 @@ _**💃✨ Team Princess Maker's History ✨🧚**_
 
 ## 👌 Rules
 - 코딩 컨벤션
-- 커밋 컨벤션
+- [네이밍 컨벤션](https://github.com/DeveloperAcademy-POSTECH/2024-MC2-M1-PrincessMaker/wiki/📝-네이밍-컨벤션)
 - 브랜치 전략
 - 코드리뷰
 - 폴더링
