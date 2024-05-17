@@ -40,6 +40,7 @@
   [Design] #1 - 레이아웃 구현
 
   In CLI) 
-  git commit -m "[Design] #24 - Cloth List UI 구현" -m "상세설명입니다. 리스트 생김새만 구현했고, 아직 당겨서 새로 추가는 불가능해요"
+  git commit -m "[Design] #24 - Cloth List UI 구현" -m "상세설명입니다. 
+  리스트 생김새만 구현했고, 아직 당겨서 새로 추가는 불가능해요"
 
   ```
