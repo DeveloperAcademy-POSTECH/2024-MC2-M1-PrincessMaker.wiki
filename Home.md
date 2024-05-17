@@ -7,6 +7,8 @@ _**💃✨ Team Princess Maker's History ✨🧚**_
 <br>
 
 ## 👌 Rules
+> 아래 규칙을 기본으로 하되 의견이 있다면 자유롭게 이야기합시다!
+
 - [☝️ 코딩 컨벤션](https://github.com/DeveloperAcademy-POSTECH/2024-MC2-M1-PrincessMaker/wiki/☝%EF%B8%8F-코딩-컨벤션)
 - [📝 네이밍 컨벤션](https://github.com/DeveloperAcademy-POSTECH/2024-MC2-M1-PrincessMaker/wiki/📝-네이밍-컨벤션)
 - [🔀 깃 컨벤션](https://github.com/DeveloperAcademy-POSTECH/2024-MC2-M1-PrincessMaker/wiki/🔀-깃-컨벤션)
