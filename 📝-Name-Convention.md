@@ -1,4 +1,4 @@
-### Prefix
+### 0. Prefix
   
   ```
   [Design]: 뷰 짜기
@@ -11,7 +11,7 @@
   [Setting]: 세팅
   ```
 
-### Issue Naming
+### 1. Issue Naming
 - **이슈 Title**
 
   ```
