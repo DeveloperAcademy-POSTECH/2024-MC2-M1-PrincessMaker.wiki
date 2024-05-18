@@ -25,5 +25,5 @@ _**💃✨ Team Princess Maker's History ✨🧚**_
 |240515|❌    |240522|-    |
 |240516|[✨](https://github.com/DeveloperAcademy-POSTECH/2024-MC2-M1-PrincessMaker/issues/2)     |240523|-     |
 |240517|[🌼](https://github.com/DeveloperAcademy-POSTECH/2024-MC2-M1-PrincessMaker/issues/6)     |240524|-     |
-|240518|-     |240525|-     |
+|240518|[💤](https://github.com/DeveloperAcademy-POSTECH/2024-MC2-M1-PrincessMaker/issues/10)    |240525|-     |
 |240519|-     |240526|-     |
