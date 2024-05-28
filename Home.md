@@ -1,5 +1,7 @@
 <div align="center">
-[Logo/Cover Image]
+
+![STOD Banner](https://github.com/DeveloperAcademy-POSTECH/2024-MC2-M1-PrincessMaker/assets/87518742/3f6f19a2-5539-445b-b384-7df30bb2cb8e)
+
 
 _**💃✨ Team Princess Maker's History ✨🧚**_
 
