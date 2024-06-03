@@ -20,12 +20,14 @@ _**💃✨ Team Princess Maker's History ✨🧚**_
 ## 📚 데일리 스크럼 & 회고
 > 회고는 매일 밤 자기전에 작성, 데일리 스크럼은 세션 시작시간에 진행합니다.
 
-|Date|Link|Date|Link|
-|:----:|:----:|:----:|:----:|
-|240513|❌    |240520|-    |
-|240514|❌    |240521|-    |
-|240515|❌    |240522|-    |
-|240516|[✨](https://github.com/DeveloperAcademy-POSTECH/2024-MC2-M1-PrincessMaker/issues/2)     |240523|-     |
-|240517|[🌼](https://github.com/DeveloperAcademy-POSTECH/2024-MC2-M1-PrincessMaker/issues/6)     |240524|-     |
-|240518|[💤](https://github.com/DeveloperAcademy-POSTECH/2024-MC2-M1-PrincessMaker/issues/10)    |240525|-     |
-|240519|-     |240526|-     |
+ - **1차 스프린트 <MC2 쇼케이스 준비>**
+
+|Date|Link|Date|Link|Date|Link|
+|:----:|:----:|:----:|:----:|:----:|:----:|
+|240513|❌    |240520|[😱](https://github.com/DeveloperAcademy-POSTECH/2024-MC2-M1-PrincessMaker/issues/24)    |240527|[🎉](https://github.com/DeveloperAcademy-POSTECH/2024-MC2-M1-PrincessMaker/issues/46)    |
+|240514|❌    |240521|[🏃](https://github.com/DeveloperAcademy-POSTECH/2024-MC2-M1-PrincessMaker/issues/27)    |240528|[🌟](https://github.com/DeveloperAcademy-POSTECH/2024-MC2-M1-PrincessMaker/issues/47)    |
+|240515|❌    |240522|[🌈](https://github.com/DeveloperAcademy-POSTECH/2024-MC2-M1-PrincessMaker/issues/29)    |240529|❌|
+|240516|[✨](https://github.com/DeveloperAcademy-POSTECH/2024-MC2-M1-PrincessMaker/issues/2)     |240523|[🪄](https://github.com/DeveloperAcademy-POSTECH/2024-MC2-M1-PrincessMaker/issues/36)     | 240530 |**쇼케이스**|
+|240517|[🌼](https://github.com/DeveloperAcademy-POSTECH/2024-MC2-M1-PrincessMaker/issues/6)     |240524|[⏳](https://github.com/DeveloperAcademy-POSTECH/2024-MC2-M1-PrincessMaker/issues/38)     |-|-|
+|240518|[💤](https://github.com/DeveloperAcademy-POSTECH/2024-MC2-M1-PrincessMaker/issues/10)    |240525|[💦](https://github.com/DeveloperAcademy-POSTECH/2024-MC2-M1-PrincessMaker/issues/40)     |-|-|
+|240519|[🥱](https://github.com/DeveloperAcademy-POSTECH/2024-MC2-M1-PrincessMaker/issues/15)    |240526|[☄️](https://github.com/DeveloperAcademy-POSTECH/2024-MC2-M1-PrincessMaker/issues/43)     |-|-|
