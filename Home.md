@@ -20,7 +20,7 @@ _**💃✨ Team Princess Maker's History ✨🧚**_
 ## 📚 데일리 스크럼 & 회고
 > 회고는 매일 밤 자기전에 작성, 데일리 스크럼은 세션 시작시간에 진행합니다.
 
- - **1차 스프린트 <MC2 쇼케이스 준비>**
+ - **1차 스프린트 <MC2> 04.29 - 05.31**
 
 |Date|Link|Date|Link|Date|Link|
 |:----:|:----:|:----:|:----:|:----:|:----:|
@@ -31,3 +31,15 @@ _**💃✨ Team Princess Maker's History ✨🧚**_
 |240517|[🌼](https://github.com/DeveloperAcademy-POSTECH/2024-MC2-M1-PrincessMaker/issues/6)     |240524|[⏳](https://github.com/DeveloperAcademy-POSTECH/2024-MC2-M1-PrincessMaker/issues/38)     |-|-|
 |240518|[💤](https://github.com/DeveloperAcademy-POSTECH/2024-MC2-M1-PrincessMaker/issues/10)    |240525|[💦](https://github.com/DeveloperAcademy-POSTECH/2024-MC2-M1-PrincessMaker/issues/40)     |-|-|
 |240519|[🥱](https://github.com/DeveloperAcademy-POSTECH/2024-MC2-M1-PrincessMaker/issues/15)    |240526|[☄️](https://github.com/DeveloperAcademy-POSTECH/2024-MC2-M1-PrincessMaker/issues/43)     |-|-|
+
+ - **2차 스프린트 <앱스토어 배포> 06.03 - 06.09**
+
+|Date|Link|
+|:----:|:----:|
+|240603|[🏓](https://github.com/DeveloperAcademy-POSTECH/2024-MC2-M1-PrincessMaker/issues/49)|
+|240604|-|
+|240605|-|
+|240606|-|
+|240607|-|
+|240608|-|
+|240609|**배포**|
