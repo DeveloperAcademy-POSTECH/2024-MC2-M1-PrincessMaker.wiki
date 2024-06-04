@@ -32,14 +32,10 @@ _**💃✨ Team Princess Maker's History ✨🧚**_
 |240518|[💤](https://github.com/DeveloperAcademy-POSTECH/2024-MC2-M1-PrincessMaker/issues/10)    |240525|[💦](https://github.com/DeveloperAcademy-POSTECH/2024-MC2-M1-PrincessMaker/issues/40)     |-|-|
 |240519|[🥱](https://github.com/DeveloperAcademy-POSTECH/2024-MC2-M1-PrincessMaker/issues/15)    |240526|[☄️](https://github.com/DeveloperAcademy-POSTECH/2024-MC2-M1-PrincessMaker/issues/43)     |-|-|
 
+<br>
+
  - **2차 스프린트 <앱스토어 배포> 06.03 - 06.09**
 
-|Date|Link|
-|:----:|:----:|
-|240603|[🏓](https://github.com/DeveloperAcademy-POSTECH/2024-MC2-M1-PrincessMaker/issues/49)|
-|240604|-|
-|240605|-|
-|240606|-|
-|240607|-|
-|240608|-|
-|240609|**배포**|
+| 240603 | 240604 | 240605 | 240606 | 240607 | 240608 | 240609 |
+|:----:|:----:|:----:|:----:|:----:|:----:|:----:|
+|[🏓](https://github.com/DeveloperAcademy-POSTECH/2024-MC2-M1-PrincessMaker/issues/49)|-|-|-|-|-|**배포**|
