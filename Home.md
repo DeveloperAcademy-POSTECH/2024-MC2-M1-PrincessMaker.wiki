@@ -38,4 +38,4 @@ _**💃✨ Team Princess Maker's History ✨🧚**_
 
 | 240603 | 240604 | 240605 | 240606 | 240607 | 240608 | 240609 |
 |:----:|:----:|:----:|:----:|:----:|:----:|:----:|
-|[🏓](https://github.com/DeveloperAcademy-POSTECH/2024-MC2-M1-PrincessMaker/issues/49)|-|-|-|-|-|**배포**|
+|[🏓](https://github.com/DeveloperAcademy-POSTECH/2024-MC2-M1-PrincessMaker/issues/49)|[🥱](https://github.com/DeveloperAcademy-POSTECH/2024-MC2-M1-PrincessMaker/issues/49)|-|-|-|-|**배포**|
